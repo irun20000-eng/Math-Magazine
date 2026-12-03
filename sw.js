@@ -1,4 +1,4 @@
-const CACHE_NAME = "prism-magazine-v2";
+const CACHE_NAME = "prism-magazine-v3";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -77,6 +77,8 @@ self.addEventListener("fetch", (event) => {
     request.mode === "navigate" ||
     url.pathname.endsWith(".html") ||
     url.pathname.endsWith(".json") ||
+    url.pathname.endsWith(".css") ||
+    url.pathname.endsWith(".js") ||
     url.pathname.endsWith("/");
 
   event.respondWith(isDataOrDoc ? networkFirst(request) : staleWhileRevalidate(request));

@@ -535,6 +535,8 @@ img {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 0.9rem;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .figure-box img {
@@ -708,7 +710,13 @@ img {
 }
 
 /* KaTeX Overflow Prevention */
+.story-math {
+  max-width: 100%;
+  min-width: 0;
+}
+
 .katex-display {
+  max-width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
   padding: 0.85rem 1.1rem;
