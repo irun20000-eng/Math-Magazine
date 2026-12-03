@@ -12,6 +12,8 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -146,6 +148,16 @@ img {
 .btn-print:hover {
   background: color-mix(in srgb, var(--accent) 88%, #000);
   border-color: var(--accent);
+}
+
+.btn-install {
+  border-color: color-mix(in srgb, var(--accent-2) 45%, transparent);
+  color: var(--accent-2);
+  background: var(--accent-2-soft);
+}
+
+.btn-install[hidden] {
+  display: none;
 }
 
 .subnav-bar {
@@ -318,23 +330,44 @@ img {
   gap: 1.5rem;
 }
 
+.editorial-eyebrow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.45rem;
+}
+
+.editorial-source-meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
 .editorial-note h2 {
   font-family: var(--font-serif);
-  font-size: 1.3rem;
-  margin: 0 0 0.7rem;
-  line-height: 1.4;
+  font-size: clamp(1.06rem, 1.48vw, 1.22rem);
+  letter-spacing: -0.025em;
+  margin: 0 0 0.8rem;
+  line-height: 1.38;
+  text-wrap: balance;
+  word-break: keep-all;
 }
 
 .editorial-lead {
+  font-size: 0.96rem;
   font-weight: 600;
+  line-height: 1.74;
   color: var(--ink);
-  margin: 0 0 0.7rem;
+  margin: 0 0 0.75rem;
 }
 
 .editorial-note p {
-  font-size: 0.94rem;
+  font-size: 0.92rem;
+  line-height: 1.78;
   color: var(--ink-soft);
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.68rem;
 }
 
 .toc-heading {

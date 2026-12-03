@@ -171,6 +171,10 @@ function bindEvents() {
     const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
     html.setAttribute("data-theme", next);
     els.themeBtn.textContent = next === "dark" ? "☀️ 라이트" : "🌙 다크";
+    const metaTheme = document.getElementById("meta-theme-color");
+    if (metaTheme) {
+      metaTheme.setAttribute("content", next === "dark" ? "#0E1116" : "#F6F3EB");
+    }
   });
 
   document.getElementById("drawer-backdrop").addEventListener("click", closeGuideDrawer);
@@ -291,7 +295,62 @@ function bindEvents() {
   });
 }
 
+function setupPwa() {
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker
+        .register("./sw.js", { scope: "./" })
+        .catch((err) => console.warn("SW registration skipped:", err));
+    });
+  }
+
+  const installBtn = document.getElementById("btn-install-pwa");
+  if (!installBtn) return;
+
+  let deferredPrompt = null;
+  const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const isStandalone =
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+
+  if (isIos && !isStandalone) {
+    installBtn.hidden = false;
+  }
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (!isStandalone) {
+      installBtn.hidden = false;
+    }
+  });
+
+  installBtn.addEventListener("click", async () => {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      if (outcome === "accepted") {
+        installBtn.hidden = true;
+      }
+      return;
+    }
+    if (isIos) {
+      showToast("Safari 하단 공유 버튼 → '홈 화면에 추가'를 누르면 앱으로 설치됩니다.");
+    } else {
+      showToast("브라우저 메뉴에서 '홈 화면에 추가' 또는 '앱 설치'를 선택해 주세요.");
+    }
+  });
+
+  window.addEventListener("appinstalled", () => {
+    deferredPrompt = null;
+    installBtn.hidden = true;
+    showToast("PRISM 앱이 홈 화면에 설치되었습니다.");
+  });
+}
+
 async function init() {
+  setupPwa();
   bindEvents();
   try {
     const catalog = await fetchJson("./data/catalog.json");

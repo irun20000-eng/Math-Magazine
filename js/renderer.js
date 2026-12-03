@@ -53,7 +53,10 @@ export function renderMagazineView(container, issue, coverStory) {
 
         <div class="contents-panel">
           <div class="editorial-note">
-            <div class="toc-heading">EDITOR'S NOTE · ${escapeHtml(issue.sourceMeta)}</div>
+            <div class="editorial-eyebrow">
+              <span class="toc-heading" style="margin:0;">EDITOR'S NOTE · 편집장의 글</span>
+              <span class="editorial-source-meta">${escapeHtml(issue.sourceMeta)}</span>
+            </div>
             <h2>${escapeHtml(issue.editorialNote.title)}</h2>
             <p class="editorial-lead">${escapeHtml(issue.editorialNote.lead)}</p>
             ${issue.editorialNote.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
