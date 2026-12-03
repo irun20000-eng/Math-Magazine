@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" role="img" aria-label="청소년 AI 활용 복수응답 교집합 범위 도표">
+<defs><style>
+  .t { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14px; font-weight: 700; fill: #15181C; }
+  .s { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11.5px; fill: #4E5560; }
+  .num { font-family: "JetBrains Mono", sans-serif; font-size: 13px; font-weight: 700; }
+</style></defs>
+<rect width="880" height="320" rx="12" fill="#F6F3EB"/>
+<text x="30" y="30" class="t">시카고대 청소년(13~17세) 1,017명 설문: AI 사용자 70% 내 복수응답 교집합 추론</text>
+<rect x="30" y="50" width="820" height="240" rx="8" fill="#FCFBF8" stroke="#D8D2C5"/>
+<text x="60" y="84" class="s" font-weight="700">① 교집합 최솟값: n(A∪B) = 100% 일 때 → n(A∩B) = 63% + 77% - 100% = 40%</text>
+<rect x="60" y="96" width="315.0" height="32" rx="4" fill="rgba(14,107,168,0.32)" stroke="#0E6BA8"/>
+<rect x="175.0" y="102" width="385.0" height="32" rx="4" fill="rgba(217,78,40,0.32)" stroke="#D94E28"/>
+<rect x="175.0" y="96" width="200.0" height="38" fill="rgba(21,122,88,0.45)" stroke="#157A58" stroke-width="1.8"/>
+<text x="275.0" y="120" text-anchor="middle" class="num" fill="#0B4F38">최소 40%</text>
+<text x="60" y="178" class="s" font-weight="700">② 교집합 최댓값: A ⊂ B 일 때 → n(A∩B) = min(63%, 77%) = 63%</text>
+<rect x="60" y="190" width="385.0" height="38" rx="4" fill="rgba(217,78,40,0.25)" stroke="#D94E28"/>
+<rect x="60" y="193" width="315.0" height="32" rx="4" fill="rgba(21,122,88,0.45)" stroke="#157A58" stroke-width="1.8"/>
+<text x="217.5" y="214" text-anchor="middle" class="num" fill="#0B4F38">최대 63% (A⊂B)</text>
+<rect x="595" y="78" width="230" height="180" rx="8" fill="#FFF" stroke="#D8D2C5"/>
+<text x="615" y="108" class="s" font-weight="700" fill="#15181C">교과 연결 핵심 공식</text>
+<text x="615" y="136" class="num" fill="#0E6BA8">n(A∩B) ∈ [40%, 63%]</text>
+<text x="615" y="164" class="s">• A (답 얻기): 63%</text>
+<text x="615" y="186" class="s">• B (아이디어·점검): 77%</text>
+<text x="615" y="214" class="s" fill="#157A58" font-weight="700">전체 1,017명 기준 환산:</text>
+<text x="615" y="234" class="s">약 28.0% ~ 44.1% 학생이 병행</text>
+<text x="60" y="268" class="s">※ 복수응답 비율의 합(140%)이 100%를 초과한 40%p는 반드시 두 목적을 모두 사용하는 학생의 최소 비율입니다.</text>
+</svg>

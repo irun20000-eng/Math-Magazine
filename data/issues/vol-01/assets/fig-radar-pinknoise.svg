@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-label="1/f 분홍 소음 로그-로그 파워 스펙트럼">
+<defs><style>
+  .t { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14px; font-weight: 700; fill: #15181C; }
+  .s { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11px; fill: #4E5560; }
+  .ax { font-family: "JetBrains Mono", sans-serif; font-size: 10.5px; fill: #4E5560; }
+</style></defs>
+<rect width="880" height="360" rx="12" fill="#F6F3EB"/>
+<text x="30" y="30" class="t">거듭제곱 법칙과 끌리는 대화의 1/f 분홍 소음 스펙트럼 (양변 로그 직선화)</text>
+<rect x="82" y="56" width="470" height="232" rx="6" fill="#FCFBF8" stroke="#D8D2C5"/>
+<line x1="82.0" y1="56" x2="82.0" y2="288" stroke="#ECE8DF"/>
+<text x="82.0" y="304" text-anchor="middle" class="ax">10^0 Hz</text>
+<line x1="238.7" y1="56" x2="238.7" y2="288" stroke="#ECE8DF"/>
+<text x="238.7" y="304" text-anchor="middle" class="ax">10^1 Hz</text>
+<line x1="395.3" y1="56" x2="395.3" y2="288" stroke="#ECE8DF"/>
+<text x="395.3" y="304" text-anchor="middle" class="ax">10^2 Hz</text>
+<line x1="552.0" y1="56" x2="552.0" y2="288" stroke="#ECE8DF"/>
+<text x="552.0" y="304" text-anchor="middle" class="ax">10^3 Hz</text>
+<line x1="82" y1="288.0" x2="552" y2="288.0" stroke="#ECE8DF"/>
+<text x="74" y="292.0" text-anchor="end" class="ax">10^-6</text>
+<line x1="82" y1="216.6" x2="552" y2="216.6" stroke="#ECE8DF"/>
+<text x="74" y="220.6" text-anchor="end" class="ax">10^-4</text>
+<line x1="82" y1="145.2" x2="552" y2="145.2" stroke="#ECE8DF"/>
+<text x="74" y="149.2" text-anchor="end" class="ax">10^-2</text>
+<line x1="82" y1="73.8" x2="552" y2="73.8" stroke="#ECE8DF"/>
+<text x="74" y="77.8" text-anchor="end" class="ax">10^0</text>
+<line x1="82.0" y1="127.4" x2="552.0" y2="127.4" stroke="#7B8494" stroke-width="2.2" stroke-dasharray="5 4"/>
+<line x1="82.0" y1="73.8" x2="552.0" y2="180.9" stroke="#D94E28" stroke-width="3.2"/>
+<line x1="82.0" y1="73.8" x2="552.0" y2="288.0" stroke="#0E6BA8" stroke-width="2.2" stroke-dasharray="3 3"/>
+<rect x="576" y="56" width="274" height="232" rx="8" fill="#FFF" stroke="#D8D2C5"/>
+<text x="592" y="84" class="t" font-size="13">기울기 -α 가 결정하는 대화의 리듬</text>
+<text x="592" y="112" class="s" fill="#5D6470" font-weight="700">● α = 0 (백색 소음, 1/f⁰)</text>
+<text x="600" y="130" class="s">맥락 없이 튀는 무질서한 대화</text>
+<text x="592" y="162" class="s" fill="#D94E28" font-weight="700">● α ≈ 1 (분홍 소음, 1/f¹)</text>
+<text x="600" y="180" class="s">익숙함 + 적절한 새로움의 균형점</text>
+<text x="592" y="212" class="s" fill="#0E6BA8" font-weight="700">● α = 2 (갈색 소음, 1/f²)</text>
+<text x="600" y="230" class="s">지나친 관성과 반복 (지루함)</text>
+<text x="592" y="264" class="s" fill="#157A58" font-weight="700">다트머스대 31쌍 실험: 긍정 19쌍 유의 상승</text>
+<text x="317.0" y="342" text-anchor="middle" class="s">로그 주파수 log₁₀(f)</text>
+<text x="24" y="172.0" text-anchor="middle" transform="rotate(-90 24 172.0)" class="s">로그 세기 log₁₀ P(f)</text>
+</svg>

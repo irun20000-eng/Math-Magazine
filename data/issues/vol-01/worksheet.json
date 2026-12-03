@@ -1,0 +1,67 @@
+{
+  "issueId": "vol-01",
+  "title": "양자내성암호의 수학: 지수 복잡도와 격자 기저의 비밀",
+  "subtitle": "PRISM Vol.01 연계 탐구 활동지 · 대수 / 공통수학1(행렬) / 기하",
+  "duration": "50분 (1차시 탐구 또는 동아리 심화)",
+  "readingSummary": [
+    "2026년 12월, AI가 미국 표준 양자내성암호(PQC)의 수학 문제를 '이론상 더 빠르게' 푸는 양자 알고리즘을 찾았으나 실제 보안에는 위협이 없다는 판정이 내려졌습니다. 이유는 지수함수 연산 시간 T(n) = 2^(an + C₀)에서 초기 고정 비용 C₀가 크면 현실 키 크기(n = 512, 768, 1024)에서는 오히려 기존 공격보다 느리기 때문입니다.",
+    "격자 암호는 평면 또는 고차원 공간에서 정수 계수만으로 만든 격자점 L(B) 위에서 작동합니다. 서로 수직에 가까운 '좋은 기저 B'(개인키)는 목표점 t에 가장 가까운 격자점을 쉽게 찾지만, 행렬식이 ±1인 유니모듈러 행렬 U를 곱해 날카롭게 비튼 '나쁜 기저 B′ = BU'(공개키)는 반올림 한 번으로 엉뚱한 격자점으로 빗나갑니다."
+  ],
+  "figures": [
+    {
+      "src": "./data/issues/vol-01/assets/fig-crossover.svg",
+      "caption": "활동 자료 1. 점근 복잡도 곡선과 NIST 표준 실용 암호 구간 비교"
+    },
+    {
+      "src": "./data/issues/vol-01/assets/fig-lattice-basis.svg",
+      "caption": "활동 자료 2. 좋은 기저 B와 나쁜 기저 B'의 바바이 반올림 비교"
+    }
+  ],
+  "fillActivities": [
+    {
+      "title": "탐구 1 · 점근 복잡도 역전 차원 n* 찾기 (대수)",
+      "prompt": "기존 공격의 연산 시간 로그가 $\\log_2 T_1(n) = 0.292n + 16.4$이고, 새 알고리즘 모델이 $\\log_2 T_2(n) = 0.14n + 340$일 때, 두 곡선이 교차하는 임계 차원 $n^*$와 $n=768$에서의 연산 시간 차이를 빈칸에 채워 구하시오.",
+      "blanks": [
+        "1) 교차 방정식: $0.14n + 340 = 0.292n + 16.4 \\implies$ [  ①  ]$n = 323.6 \\implies n^* \\approx$ [  ②  ]",
+        "2) $n = 768$ 대입 시: $\\log_2 T_1(768) \\approx$ [  ③  ], $\\log_2 T_2(768) \\approx$ [  ④  ] $\\implies$ 새 알고리즘이 약 $2^{[\\;\\;⑤\\;\\;]}$배 더 느리다."
+      ],
+      "answer": "① 0.152  ② 2128.95 (약 2,129)  ③ 240.66  ④ 447.52  ⑤ 206.86"
+    },
+    {
+      "title": "탐구 2 · 나쁜 기저 만들기와 바바이 반올림 비교 (공통수학1 · 행렬)",
+      "prompt": "좋은 기저 $\\mathbf{B} = \\begin{pmatrix} 3 & -1 \\\\ 1 & 3 \\end{pmatrix}$에 정수 행렬 $\\mathbf{U} = \\begin{pmatrix} 5 & 4 \\\\ 6 & 5 \\end{pmatrix}$를 곱해 $\\mathbf{B}' = \\mathbf{B}\\mathbf{U}$를 만들고, 목표점 $\\mathbf{t} = \\begin{pmatrix} 11 \\\\ 8 \\end{pmatrix}$에 대해 두 기저의 해독 결과를 비교하시오.",
+      "blanks": [
+        "1) $\\det(\\mathbf{U}) =$ [  ①  ], $\\mathbf{B}' = \\begin{pmatrix} [\\;②\\;] & 7 \\\\ 23 & [\\;③\\;] \\end{pmatrix}$, $\\det(\\mathbf{B}') =$ [  ④  ]",
+        "2) $\\mathbf{B}^{-1}\\mathbf{t} = \\begin{pmatrix} 4.1 \\\\ 1.3 \\end{pmatrix} \\xrightarrow{\\text{반올림}} \\begin{pmatrix} 4 \\\\ 1 \\end{pmatrix} \\implies \\mathbf{v}^* =$ [  ⑤  ] (오차 거리 [  ⑥  ])",
+        "3) $(\\mathbf{B}')^{-1}\\mathbf{t} = \\begin{pmatrix} 15.3 \\\\ -18.1 \\end{pmatrix} \\xrightarrow{\\text{반올림}} \\begin{pmatrix} 15 \\\\ -18 \\end{pmatrix} \\implies \\mathbf{v}_{\\text{bad}} =$ [  ⑦  ] (오차 거리 [  ⑧  ])"
+      ],
+      "answer": "① 1  ② 9  ③ 19  ④ 10  ⑤ (11, 7)  ⑥ 1  ⑦ (9, 3)  ⑧ √29 (약 5.39)"
+    }
+  ],
+  "problems": [
+    {
+      "level": "문항 1 · 기초 (대수)",
+      "question": "두 알고리즘의 연산 시간이 각각 $A(n) = 2^{0.4n + 10}$, $B(n) = 2^{0.2n + 250}$일 때, $B(n) < A(n)$이 성립하는 자연수 $n$의 최솟값을 구하시오.",
+      "answer": "1201",
+      "solution": "밑 $2>1$이므로 $0.2n + 250 < 0.4n + 10 \\iff 240 < 0.2n \\iff n > 1200$이다. 따라서 최솟값은 $1201$이다."
+    },
+    {
+      "level": "문항 2 · 교과 응용 (공통수학1)",
+      "question": "정수 행렬 $\\mathbf{U} = \\begin{pmatrix} 3 & 2 \\\\ k & 3 \\end{pmatrix}$가 기존 격자 $\\mathcal{L}(\\mathbf{B})$를 단 한 점도 빠뜨리지 않고 정확히 보존하도록 하는 모든 정수 $k$의 값을 구하시오.",
+      "answer": "k = 4 또는 k = 5",
+      "solution": "격자를 완벽히 보존하려면 $|\\det(\\mathbf{U})| = 1$이어야 하므로 $|9 - 2k| = 1$이다. 따라서 $9 - 2k = 1 \\implies k = 4$, 또는 $9 - 2k = -1 \\implies k = 5$ (두 값 모두 정수)."
+    },
+    {
+      "level": "문항 3 · 심화 추론 (행렬 · 기하)",
+      "question": "활동 자료 2의 좋은 기저 $\\mathbf{B} = \\begin{pmatrix} 3 & -1 \\\\ 1 & 3 \\end{pmatrix}$에서, 목표점 $\\mathbf{t} = \\begin{pmatrix} 6 \\\\ 5 \\end{pmatrix}$에 대해 바바이 반올림으로 얻은 격자점 $\\mathbf{v}$와 그 오차 거리 $\\|\\mathbf{t} - \\mathbf{v}\\|$를 구하시오.",
+      "answer": "v = (5, 5), 오차 거리 1",
+      "solution": "$\\mathbf{B}^{-1}\\mathbf{t} = \\frac{1}{10}\\begin{pmatrix} 3 & 1 \\\\ -1 & 3 \\end{pmatrix}\\begin{pmatrix} 6 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} 2.3 \\\\ 0.9 \\end{pmatrix}$이므로 반올림하면 $(2, 1)$이다. 따라서 $\\mathbf{v} = 2(3,1)^T + 1(-1,3)^T = (5, 5)^T$이고 오차 거리는 $\\|(6-5, 5-5)\\| = 1$이다."
+    },
+    {
+      "level": "문항 4 · 탐구 확장 (통계 · 집합 연계)",
+      "question": "시카고대 설문([B-1])에서 AI를 활용하는 학생 중 '답 얻기'가 $63\\%$, '아이디어·점검'이 $77\\%$였을 때, 만약 AI를 쓰는 우리 학교 학생 $200$명 중 두 목적을 모두 사용하는 학생이 $94$명이었다면 이는 이론상 가능한 범위 안에 있는지 서술하시오.",
+      "answer": "가능하다 (47% ∈ [40%, 63%])",
+      "solution": "$200$명 중 $94$명은 $47\\%$에 해당한다. 교집합의 이론적 가능 범위는 $[63+77-100,\\, \\min(63,77)] = [40\\%,\\, 63\\%]$이므로 $47\\%$는 가능 범위 안에 정확히 포함된다."
+    }
+  ]
+}

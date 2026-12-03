@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRISM · 수학교사를 위한 심층 수리 매거진</title>
+  <meta name="description" content="수요일의 짧은 수업 아이디어 메모를 깊이 있는 과학 매거진, 교사용 지도서, A4 PDF 학습지로 확장한 수리 에디토리얼 플랫폼" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Noto+Serif+KR:wght@500;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/magazine.css" />
+  <link rel="stylesheet" href="./styles/print-pdf.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand-logo" id="btn-brand-home">
+          <span class="brand-mark">PRISM</span>
+        </a>
+        <select id="issue-select" class="issue-select" aria-label="발행 권호 선택">
+          <option value="vol-01">VOL. 01 (2026.12.03)</option>
+        </select>
+        <nav class="primary-nav" aria-label="주요 화면 전환">
+          <button type="button" class="nav-tab is-active" data-view="magazine">📖 매거진 본편</button>
+          <button type="button" class="nav-tab" data-view="archive">🗂️ 교과별 아카이브</button>
+          <button type="button" class="nav-tab" data-view="guide">🧭 교사용 해설·지도서</button>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="btn-action btn-print" id="btn-open-print">🖨️ PDF 학습지 변환</button>
+        <button type="button" class="btn-action btn-theme" id="btn-toggle-theme" aria-label="테마 전환">🌙 다크</button>
+      </div>
+    </div>
+
+    <div class="subnav-bar" id="magazine-subnav">
+      <div class="subnav-inner">
+        <a href="#sec-cover" class="subnav-link">00 표지·목차</a>
+        <a href="#sec-radar" class="subnav-link">01 Math Radar</a>
+        <a href="#sec-cover-story" class="subnav-link">02 Cover Story</a>
+        <a href="#sec-classroom" class="subnav-link">03 교실 시선</a>
+        <a href="#sec-quiz" class="subnav-link">04 확인 퀴즈</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main" id="top">
+    <div id="loading-banner" class="loading-banner">매거진 Vol.01 원고와 수리 도표를 불러오는 중입니다...</div>
+
+    <section id="view-magazine" class="app-view is-active" aria-label="매거진 본편"></section>
+    <section id="view-archive" class="app-view" aria-label="교과별 아카이브"></section>
+    <section id="view-guide" class="app-view" aria-label="교사용 해설 및 지도서"></section>
+    <section id="view-print-studio" class="app-view" aria-label="PDF 학습지 변환 스튜디오"></section>
+  </main>
+
+  <aside id="guide-drawer" class="guide-drawer" aria-hidden="true" aria-label="연동 교사용 해설">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <span class="drawer-kicker">COMPANION GUIDE</span>
+          <h3 id="drawer-title">교사용 해설</h3>
+        </div>
+        <div class="drawer-head-actions">
+          <button type="button" class="btn-small" id="btn-drawer-full">전체 지도서로 보기 ↗</button>
+          <button type="button" class="btn-close" id="btn-drawer-close" aria-label="닫기">✕</button>
+        </div>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

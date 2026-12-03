@@ -1,0 +1,112 @@
+{
+  "brand": {
+    "name": "PRISM",
+    "subtitle": "수학교사를 위한 심층 수리 에디토리얼 매거진",
+    "tagline": "수요일의 짧은 메모에서 한 권의 깊은 수학 잡지로"
+  },
+  "issues": [
+    {
+      "id": "vol-01",
+      "vol": "VOL. 01",
+      "date": "2026.12.03",
+      "sourceWeek": "2026-12-02 (2026-W49)",
+      "status": "published",
+      "title": "점근 복잡도의 역설과 격자 암호의 기하학",
+      "subtitle": "AI가 찾아낸 양자내성암호의 균열은 왜 당장 위협이 되지 않는가",
+      "coverImage": "./data/issues/vol-01/assets/cover-vol01.png",
+      "readTime": "32분 완독",
+      "subjects": ["대수", "기하", "공통수학1", "공통수학2", "확률과 통계", "인공지능 수학", "수능·교수학습"],
+      "featuredItems": ["[A-1]", "[A-2]", "[A-3]", "[B-1]", "[B-2]", "[C-1]", "[C-3]", "[D-2]"]
+    },
+    {
+      "id": "vol-02",
+      "vol": "VOL. 02",
+      "date": "2026.12.30 12:00 예정",
+      "sourceWeek": "2026-12 수집본 (12-09 · 12-16 · 12-23 · 12-30)",
+      "status": "upcoming",
+      "title": "Vol. 02 · 12월 특집호 (12월 30일 12:00 발간 예정)",
+      "subtitle": "매주 수요일 누적 수집본을 바탕으로 12월 30일 낮 12시에 자동 발간 준비가 진행됩니다.",
+      "coverImage": "",
+      "readTime": "준비 중",
+      "subjects": ["미적분", "확률과 통계", "인공지능 수학"],
+      "featuredItems": []
+    }
+  ],
+  "archiveEntries": [
+    {
+      "id": "vol01-cover-a1",
+      "issueId": "vol-01",
+      "vol": "VOL. 01",
+      "date": "2026.12",
+      "sourceCode": "[A-1]",
+      "kind": "Cover Story · 심층 특집",
+      "title": "AI가 찾아낸 양자내성암호의 균열? — 격자 기하학과 '점근 복잡도 vs 현실 암호 키'의 역설",
+      "subjects": ["대수", "기하", "공통수학1", "인공지능 수학"],
+      "curriculumLink": "지수·로그함수 증가 속도, 행렬과 행렬식, 평면벡터의 일차결합",
+      "summary": "거대 차원에서만 빨라지는 점근 알고리즘의 한계와, 유니모듈러 행렬로 꼬아놓은 격자 기저의 바바이 반올림 트랩도어를 손으로 계산해 봅니다.",
+      "targetSection": "cover-story",
+      "hasGuide": true,
+      "hasWorksheet": true
+    },
+    {
+      "id": "vol01-radar-a2",
+      "issueId": "vol-01",
+      "vol": "VOL. 01",
+      "date": "2026.12",
+      "sourceCode": "[A-2]",
+      "kind": "Math Radar · 인포그래픽",
+      "title": "오픈AI, 57년 행렬 곱셈 복잡도 난제 증명 주장 (동료 심사 전)",
+      "subjects": ["공통수학1", "인공지능 수학"],
+      "curriculumLink": "행렬의 곱셈 연산 횟수와 시간 복잡도 지수 ω",
+      "summary": "두 n×n 행렬을 곱할 때 n³번의 스칼라 곱셈이 왜 2.807, 2.37155까지 내려왔는지, 그리고 하한 ω=2의 장벽을 살펴봅니다.",
+      "targetSection": "radar",
+      "hasGuide": false,
+      "hasWorksheet": false
+    },
+    {
+      "id": "vol01-radar-a3",
+      "issueId": "vol-01",
+      "vol": "VOL. 01",
+      "date": "2026.12",
+      "sourceCode": "[A-3]",
+      "kind": "Math Radar · 인포그래픽",
+      "title": "끌리는 대화의 '1/f 분홍 소음' 법칙과 거듭제곱 함수",
+      "subjects": ["대수", "확률과 통계"],
+      "curriculumLink": "거듭제곱 함수, 양변 로그 직선화(log-log plot), 두 집단 유의차",
+      "summary": "다트머스대 스피드데이팅 31쌍 대화 분석에서 발견된 1/f 분홍 소음 스펙트럼의 로그 기울기 -1을 해석합니다.",
+      "targetSection": "radar",
+      "hasGuide": false,
+      "hasWorksheet": false
+    },
+    {
+      "id": "vol01-radar-b1",
+      "issueId": "vol-01",
+      "vol": "VOL. 01",
+      "date": "2026.12",
+      "sourceCode": "[B-1]",
+      "kind": "Math Radar · 인포그래픽",
+      "title": "청소년 70% AI 학업 활용 실태: 복수응답 속 교집합 추론",
+      "subjects": ["공통수학2", "확률과 통계"],
+      "curriculumLink": "합집합·교집합 원소의 개수 부등식 범위 추론",
+      "summary": "63%와 77%의 합이 140%를 넘을 때, 두 응답을 모두 고른 학생 비율이 40%~63% 사이에 놓임을 시각적으로 증명합니다.",
+      "targetSection": "radar",
+      "hasGuide": false,
+      "hasWorksheet": false
+    },
+    {
+      "id": "vol01-lens-c3",
+      "issueId": "vol-01",
+      "vol": "VOL. 01",
+      "date": "2026.12",
+      "sourceCode": "[C-1][C-3][D-2]",
+      "kind": "Classroom Lens · 교실 단평",
+      "title": "2027 수능 공통 21번 오답률 98%와 육각형 개념 카드 질문 수업",
+      "subjects": ["수능·교수학습", "인공지능 수학"],
+      "curriculumLink": "고난도 문항의 조건 구조 번역과 개념 관계망 시각화",
+      "summary": "이의신청 76문항 전원 기각으로 확정된 2027 수능에서 드러난 최상위 변별 구조와 교실 질문 수업 우수사례를 연결합니다.",
+      "targetSection": "classroom",
+      "hasGuide": false,
+      "hasWorksheet": false
+    }
+  ]
+}

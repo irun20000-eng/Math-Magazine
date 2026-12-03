@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-label="행렬 곱셈 연산 복잡도 지수 오메가 57년 타임라인">
+<defs><style>
+  .t { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14px; font-weight: 700; fill: #15181C; }
+  .s { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11px; fill: #555C66; }
+  .ax { font-family: "JetBrains Mono", sans-serif; font-size: 10.5px; fill: #4E5560; }
+</style></defs>
+<rect width="880" height="360" rx="12" fill="#F6F3EB"/>
+<text x="30" y="30" class="t">57년 행렬 곱셈 복잡도 지수 ω 추이: O(n^ω)의 하한선 2.0을 향한 경주</text>
+<rect x="82" y="56" width="754" height="232" rx="6" fill="#FCFBF8" stroke="#D8D2C5"/>
+<line x1="82" y1="268.7" x2="836" y2="268.7" stroke="#C92A2A" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="74" y="272.7" text-anchor="end" class="ax">2.0</text>
+<line x1="82" y1="230.0" x2="836" y2="230.0" stroke="#ECE8DF" stroke-width="0.9"/>
+<text x="74" y="234.0" text-anchor="end" class="ax">2.2</text>
+<line x1="82" y1="191.3" x2="836" y2="191.3" stroke="#ECE8DF" stroke-width="0.9"/>
+<text x="74" y="195.3" text-anchor="end" class="ax">2.4</text>
+<line x1="82" y1="152.7" x2="836" y2="152.7" stroke="#ECE8DF" stroke-width="0.9"/>
+<text x="74" y="156.7" text-anchor="end" class="ax">2.6</text>
+<line x1="82" y1="114.0" x2="836" y2="114.0" stroke="#ECE8DF" stroke-width="0.9"/>
+<text x="74" y="118.0" text-anchor="end" class="ax">2.8</text>
+<line x1="82" y1="75.3" x2="836" y2="75.3" stroke="#ECE8DF" stroke-width="0.9"/>
+<text x="74" y="79.3" text-anchor="end" class="ax">3.0</text>
+<text x="94" y="262.7" class="s" fill="#C92A2A" font-weight="700">이론적 절대 하한 ω ≥ 2.0 (n²개 원소 기록 시간)</text>
+<polyline fill="none" stroke="#0E6BA8" stroke-width="2.6" points="117.9,75.3 129.9,112.6 273.5,167.7 381.2,196.1 668.4,196.6 788.1,196.8"/>
+<circle cx="117.9" cy="75.3" r="5.5" fill="#4E5560" stroke="#FFF" stroke-width="1.6"/>
+<text x="117.9" y="57.3" text-anchor="middle" class="s" font-weight="700">고전 정의 (3.000)</text>
+<text x="117.9" y="304" text-anchor="middle" class="ax">1968</text>
+<circle cx="129.9" cy="112.6" r="5.5" fill="#0E6BA8" stroke="#FFF" stroke-width="1.6"/>
+<text x="129.9" y="130.6" text-anchor="middle" class="s" font-weight="700">Strassen (2.807)</text>
+<text x="129.9" y="304" text-anchor="middle" class="ax">1969</text>
+<circle cx="273.5" cy="167.7" r="5.5" fill="#0E6BA8" stroke="#FFF" stroke-width="1.6"/>
+<text x="273.5" y="149.7" text-anchor="middle" class="s" font-weight="700">Schönhage (2.522)</text>
+<text x="273.5" y="304" text-anchor="middle" class="ax">1981</text>
+<circle cx="381.2" cy="196.1" r="5.5" fill="#0E6BA8" stroke="#FFF" stroke-width="1.6"/>
+<text x="381.2" y="178.1" text-anchor="middle" class="s" font-weight="700">CW (2.3755)</text>
+<text x="381.2" y="304" text-anchor="middle" class="ax">1990</text>
+<circle cx="668.4" cy="196.6" r="5.5" fill="#0E6BA8" stroke="#FFF" stroke-width="1.6"/>
+<text x="668.4" y="214.6" text-anchor="middle" class="s" font-weight="700">Le Gall (2.3729)</text>
+<text x="668.4" y="304" text-anchor="middle" class="ax">2014</text>
+<circle cx="788.1" cy="196.8" r="5.5" fill="#157A58" stroke="#FFF" stroke-width="1.6"/>
+<text x="788.1" y="178.8" text-anchor="middle" class="s" font-weight="700">Alman-W. (2.37155)</text>
+<text x="788.1" y="304" text-anchor="middle" class="ax">2024</text>
+<circle cx="812.1" cy="196.8" r="7" fill="#D94E28" stroke="#FFF" stroke-width="1.8"/>
+<rect x="597.1" y="120.8" width="210" height="54" rx="6" fill="#FFF3EE" stroke="#D94E28" stroke-width="1.2"/>
+<text x="607.1" y="140.8" class="s" fill="#B63A17" font-weight="700">2026.11 OpenAI 개선 불가 증명 주장</text>
+<text x="607.1" y="158.8" class="s" fill="#6E2E1C">※ 동료 심사 전 주장 단계 (검증 필요)</text>
+<text x="459.0" y="342" text-anchor="middle" class="s">연도 (1968–2026)</text>
+</svg>

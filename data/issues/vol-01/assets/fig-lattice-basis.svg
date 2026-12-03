@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-label="2차원 격자 기저 비교 및 바바이 반올림 도해">
+<defs>
+  <style>
+    .title { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14px; font-weight: 700; fill: #15181C; }
+    .sub { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11.5px; fill: #575E68; }
+    .lbl-sm { font-family: "JetBrains Mono", "IBM Plex Sans KR", sans-serif; font-size: 11px; font-weight: 600; }
+    .lbl-bold { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11.5px; font-weight: 700; }
+  </style>
+  <clipPath id="clip-bad"><rect x="480" y="64" width="410" height="320" rx="8"/></clipPath>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#157A58"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0E6BA8"/></marker>
+  <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D94E28"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C87A08"/></marker>
+</defs>
+<rect width="920" height="440" rx="12" fill="#F6F3EB"/>
+<text x="30" y="34" class="title">[개인키 · 좋은 기저 B] 직교에 가까움 (하다마드 비율 H = 1.000)</text>
+<text x="30" y="52" class="sub">B⁻¹t = (4.1, 1.3) → 반올림 (4, 1) ⇒ 최근접 격자점 v*=(11,7) 정확히 복원</text>
+<text x="480" y="34" class="title">[공개키 · 나쁜 기저 B' = BU] 극단적 예각 (하다마드 비율 H = 0.141)</text>
+<text x="480" y="52" class="sub">(B')⁻¹t = (15.3, -18.1) → 반올림 (15, -18) ⇒ v_bad=(9,3)으로 이탈</text>
+<rect x="30.0" y="64.0" width="410.0" height="320.0" rx="8" fill="#FCFBF8" stroke="#D8D2C5" stroke-width="1.2"/>
+<line x1="57.3" y1="64.0" x2="57.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="84.7" y1="64.0" x2="84.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="112.0" y1="64.0" x2="112.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="139.3" y1="64.0" x2="139.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="166.7" y1="64.0" x2="166.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="194.0" y1="64.0" x2="194.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="221.3" y1="64.0" x2="221.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="248.7" y1="64.0" x2="248.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="276.0" y1="64.0" x2="276.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="303.3" y1="64.0" x2="303.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="330.7" y1="64.0" x2="330.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="358.0" y1="64.0" x2="358.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="385.3" y1="64.0" x2="385.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="412.7" y1="64.0" x2="412.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="358.4" x2="440.0" y2="358.4" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="332.8" x2="440.0" y2="332.8" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="307.2" x2="440.0" y2="307.2" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="281.6" x2="440.0" y2="281.6" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="256.0" x2="440.0" y2="256.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="230.4" x2="440.0" y2="230.4" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="204.8" x2="440.0" y2="204.8" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="179.2" x2="440.0" y2="179.2" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="153.6" x2="440.0" y2="153.6" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="128.0" x2="440.0" y2="128.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="102.4" x2="440.0" y2="102.4" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="30.0" y1="76.8" x2="440.0" y2="76.8" stroke="#EFECE4" stroke-width="0.8"/>
+<polygon points="303.3,256.0 385.3,230.4 358.0,153.6 276.0,179.2" fill="rgba(14,107,168,0.12)" stroke="#0E6BA8" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="84.7,358.4 166.7,332.8 139.3,256.0 57.3,281.6" fill="rgba(21,122,88,0.12)" stroke="#157A58" stroke-width="1.3"/>
+<line x1="84.7" y1="358.4" x2="166.7" y2="332.8" stroke="#157A58" stroke-width="2.4" marker-end="url(#arr-green)"/>
+<line x1="84.7" y1="358.4" x2="57.3" y2="281.6" stroke="#0E6BA8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<text x="169.4" y="343.0" class="lbl-sm" fill="#157A58">b₁=(3,1)</text>
+<text x="62.8" y="266.2" class="lbl-sm" fill="#0E6BA8">b₂=(-1,3)</text>
+<circle cx="112.0" cy="358.4" r="3.2" fill="#2B303A"/>
+<circle cx="84.7" cy="281.6" r="3.2" fill="#2B303A"/>
+<circle cx="57.3" cy="204.8" r="3.2" fill="#2B303A"/>
+<circle cx="194.0" cy="332.8" r="3.2" fill="#2B303A"/>
+<circle cx="166.7" cy="256.0" r="3.2" fill="#2B303A"/>
+<circle cx="139.3" cy="179.2" r="3.2" fill="#2B303A"/>
+<circle cx="112.0" cy="102.4" r="3.2" fill="#2B303A"/>
+<circle cx="248.7" cy="230.4" r="3.2" fill="#2B303A"/>
+<circle cx="221.3" cy="153.6" r="3.2" fill="#2B303A"/>
+<circle cx="194.0" cy="76.8" r="3.2" fill="#2B303A"/>
+<circle cx="385.3" cy="358.4" r="3.2" fill="#2B303A"/>
+<circle cx="358.0" cy="281.6" r="3.2" fill="#2B303A"/>
+<circle cx="303.3" cy="128.0" r="3.2" fill="#2B303A"/>
+<circle cx="412.7" cy="179.2" r="3.2" fill="#2B303A"/>
+<circle cx="385.3" cy="102.4" r="3.2" fill="#2B303A"/>
+<line x1="330.7" y1="179.2" x2="330.7" y2="204.8" stroke="#157A58" stroke-width="2.2"/>
+<circle cx="330.7" cy="204.8" r="6" fill="#157A58" stroke="#FFF" stroke-width="1.6"/>
+<text x="339.7" y="216.8" class="lbl-bold" fill="#157A58">v*=(11,7) 성공 (거리 1.00)</text>
+<polygon points="330.7,173.2 336.7,179.2 330.7,185.2 324.7,179.2" fill="#C92A2A" stroke="#FFF" stroke-width="1.4"/>
+<text x="338.7" y="174.2" class="lbl-bold" fill="#C92A2A">목표점 t=(11,8)</text>
+<rect x="480.0" y="64.0" width="410.0" height="320.0" rx="8" fill="#FCFBF8" stroke="#D8D2C5" stroke-width="1.2"/>
+<line x1="507.3" y1="64.0" x2="507.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="534.7" y1="64.0" x2="534.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="562.0" y1="64.0" x2="562.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="589.3" y1="64.0" x2="589.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="616.7" y1="64.0" x2="616.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="644.0" y1="64.0" x2="644.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="671.3" y1="64.0" x2="671.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="698.7" y1="64.0" x2="698.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="726.0" y1="64.0" x2="726.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="753.3" y1="64.0" x2="753.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="780.7" y1="64.0" x2="780.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="808.0" y1="64.0" x2="808.0" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="835.3" y1="64.0" x2="835.3" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="862.7" y1="64.0" x2="862.7" y2="384.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="358.4" x2="890.0" y2="358.4" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="332.8" x2="890.0" y2="332.8" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="307.2" x2="890.0" y2="307.2" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="281.6" x2="890.0" y2="281.6" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="256.0" x2="890.0" y2="256.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="230.4" x2="890.0" y2="230.4" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="204.8" x2="890.0" y2="204.8" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="179.2" x2="890.0" y2="179.2" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="153.6" x2="890.0" y2="153.6" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="128.0" x2="890.0" y2="128.0" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="102.4" x2="890.0" y2="102.4" stroke="#EFECE4" stroke-width="0.8"/>
+<line x1="480.0" y1="76.8" x2="890.0" y2="76.8" stroke="#EFECE4" stroke-width="0.8"/>
+<g clip-path="url(#clip-bad)">
+<polygon points="507.3,844.8 753.3,256.0 944.7,-230.4 698.7,358.4" fill="rgba(217,78,40,0.13)" stroke="#D94E28" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="507.3" y1="384.0" x2="635.3" y2="77.8" stroke="#D94E28" stroke-width="2.2" marker-end="url(#arr-orange)"/>
+<line x1="507.3" y1="384.0" x2="622.1" y2="92.2" stroke="#C87A08" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+</g>
+<text x="635.8" y="94.7" class="lbl-sm" fill="#D94E28">b₁'=(9,23) ↗</text>
+<text x="512.8" y="158.7" class="lbl-sm" fill="#B56A00">b₂'=(7,19) ↗</text>
+<circle cx="562.0" cy="358.4" r="3.2" fill="#2B303A"/>
+<circle cx="534.7" cy="281.6" r="3.2" fill="#2B303A"/>
+<circle cx="507.3" cy="204.8" r="3.2" fill="#2B303A"/>
+<circle cx="644.0" cy="332.8" r="3.2" fill="#2B303A"/>
+<circle cx="616.7" cy="256.0" r="3.2" fill="#2B303A"/>
+<circle cx="589.3" cy="179.2" r="3.2" fill="#2B303A"/>
+<circle cx="562.0" cy="102.4" r="3.2" fill="#2B303A"/>
+<circle cx="698.7" cy="230.4" r="3.2" fill="#2B303A"/>
+<circle cx="671.3" cy="153.6" r="3.2" fill="#2B303A"/>
+<circle cx="644.0" cy="76.8" r="3.2" fill="#2B303A"/>
+<circle cx="835.3" cy="358.4" r="3.2" fill="#2B303A"/>
+<circle cx="808.0" cy="281.6" r="3.2" fill="#2B303A"/>
+<circle cx="753.3" cy="128.0" r="3.2" fill="#2B303A"/>
+<circle cx="862.7" cy="179.2" r="3.2" fill="#2B303A"/>
+<circle cx="835.3" cy="102.4" r="3.2" fill="#2B303A"/>
+<circle cx="780.7" cy="204.8" r="4.5" fill="none" stroke="#157A58" stroke-width="1.6" stroke-dasharray="2 2"/>
+<line x1="780.7" y1="179.2" x2="726.0" y2="307.2" stroke="#D94E28" stroke-width="2.2" stroke-dasharray="5 3"/>
+<circle cx="726.0" cy="307.2" r="6" fill="#D94E28" stroke="#FFF" stroke-width="1.6"/>
+<text x="664.0" y="324.2" class="lbl-bold" fill="#D94E28">v_bad=(9,3) 오차 5.39</text>
+<polygon points="780.7,173.2 786.7,179.2 780.7,185.2 774.7,179.2" fill="#C92A2A" stroke="#FFF" stroke-width="1.4"/>
+<text x="788.7" y="174.2" class="lbl-bold" fill="#C92A2A">목표점 t=(11,8)</text>
+<text x="30" y="416" class="sub">※ 두 패널의 검은 점(격자 ℒ)은 수학적으로 100% 동일하지만, 반올림 판정 셀의 기하학적 모양(직사각형 vs 가늘고 긴 띠)이 해독 성공과 실패를 가릅니다.</text>
+</svg>
