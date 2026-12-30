@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img" aria-label="가설 수 N 증가에 따른 다중 검정 위양성 확률 폭증 곡선">
+<defs><style>
+  .t { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14px; font-weight: 700; fill: #14171C; }
+  .s { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11px; fill: #4E5560; }
+  .ax { font-family: "JetBrains Mono", sans-serif; font-size: 10.5px; fill: #4E5560; }
+  .b { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11px; font-weight: 700; }
+</style></defs>
+<rect width="880" height="340" rx="12" fill="#F6F3EB"/>
+<text x="30" y="30" class="t">다중 가설 검정의 함정: 가설 N개에서 우연 유의(위양성)가 1건 이상 나올 확률</text>
+<text x="30" y="48" class="s">FWER = 1 - (1 - 0.05)^N — 개별 유의수준 5%를 그대로 쓰면 가설 270개에서는 우연 적발이 사실상 100%입니다</text>
+<rect x="82" y="58" width="500" height="214" rx="6" fill="#FCFBF8" stroke="#D8D2C5"/>
+<line x1="82" y1="272.0" x2="582" y2="272.0" stroke="#ECE8DF"/>
+<text x="74" y="276.0" text-anchor="end" class="ax">0%</text>
+<line x1="82" y1="218.5" x2="582" y2="218.5" stroke="#ECE8DF"/>
+<text x="74" y="222.5" text-anchor="end" class="ax">25%</text>
+<line x1="82" y1="165.0" x2="582" y2="165.0" stroke="#ECE8DF"/>
+<text x="74" y="169.0" text-anchor="end" class="ax">50%</text>
+<line x1="82" y1="111.5" x2="582" y2="111.5" stroke="#ECE8DF"/>
+<text x="74" y="115.5" text-anchor="end" class="ax">75%</text>
+<line x1="82" y1="58.0" x2="582" y2="58.0" stroke="#ECE8DF"/>
+<text x="74" y="62.0" text-anchor="end" class="ax">100%</text>
+<text x="83.8" y="288" text-anchor="middle" class="ax">1</text>
+<text x="171.3" y="288" text-anchor="middle" class="ax">50</text>
+<text x="260.6" y="288" text-anchor="middle" class="ax">100</text>
+<text x="349.9" y="288" text-anchor="middle" class="ax">150</text>
+<text x="439.1" y="288" text-anchor="middle" class="ax">200</text>
+<text x="564.1" y="288" text-anchor="middle" class="ax">270</text>
+<polyline fill="none" stroke="#D94E28" stroke-width="2.9" points="83.8,261.3 90.9,223.6 99.9,186.1 108.8,157.1 117.7,134.7 126.6,117.4 135.6,103.9 144.5,93.5 153.4,85.5 162.4,79.3 171.3,74.5 180.2,70.7 189.1,67.9 198.1,65.6 207.0,63.9 215.9,62.6 224.9,61.5 233.8,60.7 242.7,60.1 251.6,59.6 260.6,59.3 269.5,59.0 278.4,58.8 287.4,58.6 296.3,58.5 305.2,58.4 314.1,58.3 323.1,58.2 332.0,58.2 340.9,58.1 349.9,58.1 358.8,58.1 367.7,58.1 376.6,58.0 385.6,58.0 394.5,58.0 403.4,58.0 412.4,58.0 421.3,58.0 430.2,58.0 439.1,58.0 448.1,58.0 457.0,58.0 465.9,58.0 474.9,58.0 483.8,58.0 492.7,58.0 501.6,58.0 510.6,58.0 519.5,58.0 528.4,58.0 537.4,58.0 546.3,58.0 555.2,58.0 564.1,58.0 564.1,58.0"/>
+<polyline fill="none" stroke="#157A58" stroke-width="2.6" stroke-dasharray="5 3" points="83.8,261.3 90.9,261.5 99.9,261.5 108.8,261.5 117.7,261.6 126.6,261.6 135.6,261.6 144.5,261.6 153.4,261.6 162.4,261.6 171.3,261.6 180.2,261.6 189.1,261.6 198.1,261.6 207.0,261.6 215.9,261.6 224.9,261.6 233.8,261.6 242.7,261.6 251.6,261.6 260.6,261.6 269.5,261.6 278.4,261.6 287.4,261.6 296.3,261.6 305.2,261.6 314.1,261.6 323.1,261.6 332.0,261.6 340.9,261.6 349.9,261.6 358.8,261.6 367.7,261.6 376.6,261.6 385.6,261.6 394.5,261.6 403.4,261.6 412.4,261.6 421.3,261.6 430.2,261.6 439.1,261.6 448.1,261.6 457.0,261.6 465.9,261.6 474.9,261.6 483.8,261.6 492.7,261.6 501.6,261.6 510.6,261.6 519.5,261.6 528.4,261.6 537.4,261.6 546.3,261.6 555.2,261.6 564.1,261.6 564.1,261.6"/>
+<circle cx="564.1" cy="58.0" r="5.5" fill="#D94E28" stroke="#FFF" stroke-width="1.5"/>
+<text x="554.1" y="78.0" text-anchor="end" class="b" fill="#D94E28">N=270: 99.9999%</text>
+<text x="367.7" y="251.3" text-anchor="middle" class="b" fill="#157A58">본페로니 보정 (≈ 5% 이하 유지)</text>
+<rect x="604" y="58" width="254" height="214" rx="8" fill="#FFF" stroke="#D8D2C5"/>
+<text x="620" y="86" class="t" font-size="12.5">앤트로픽 270개 가설 검산</text>
+<text x="620" y="116" class="s">• 염기서열(64,000자) 조합</text>
+<text x="628" y="134" class="ax" fill="#0E6BA8">4^64000 ≈ 10^38,532</text>
+<text x="620" y="164" class="s">• 보정 전 기대 위양성 수</text>
+<text x="628" y="182" class="ax" fill="#D94E28">270 × 0.05 = 13.5건</text>
+<text x="620" y="212" class="s">• 본페로니 보정 유의수준 α'</text>
+<text x="628" y="230" class="ax" fill="#157A58">0.05 / 270 ≈ 1.85×10^-4</text>
+<text x="620" y="258" class="s">• 예비 근거 4건 비율: 1.48%</text>
+<text x="332.0" y="310" text-anchor="middle" class="s">검정하는 가설의 개수 N</text>
+</svg>

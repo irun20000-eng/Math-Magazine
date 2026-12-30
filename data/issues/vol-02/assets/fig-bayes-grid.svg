@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-label="240명 학급 단위 격자로 본 AI 판별기 기저율 오류">
+<defs><style>
+  .t { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14.5px; font-weight: 700; fill: #14171C; }
+  .s { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11.5px; fill: #4E5560; }
+  .lbl { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11px; font-weight: 700; }
+  .mono { font-family: "JetBrains Mono", sans-serif; font-size: 12px; font-weight: 700; }
+</style></defs>
+<rect width="920" height="420" rx="12" fill="#F6F3EB"/>
+<text x="30" y="32" class="t">정확도 95% AI 판별기를 240명 학급(실제 사용률 5%)에 적용했을 때 일어나는 일</text>
+<text x="30" y="50" class="s">민감도 95% · 특이도 95%(위양성률 5%)일 때, 적발된 약 23명 중 절반은 무고한 학생입니다 (양성예측도 PPV = 50.0%)</text>
+<rect x="30" y="66" width="510" height="312" rx="8" fill="#FCFBF8" stroke="#D8D2C5"/>
+<circle cx="56.0" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="79.8" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="103.6" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="127.4" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="151.2" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="175.0" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="198.8" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="222.6" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="246.4" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="270.2" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="294.0" cy="98.0" r="6.6" fill="#0E6BA8"/>
+<circle cx="317.8" cy="98.0" r="6.6" fill="#93C5E8"/>
+<circle cx="341.6" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="365.4" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="389.2" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="413.0" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="436.8" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="460.6" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="484.4" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="508.2" cy="98.0" r="6.6" fill="#D94E28"/>
+<circle cx="56.0" cy="119.5" r="6.6" fill="#D94E28"/>
+<circle cx="79.8" cy="119.5" r="6.6" fill="#D94E28"/>
+<circle cx="103.6" cy="119.5" r="6.6" fill="#D94E28"/>
+<circle cx="127.4" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="119.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="141.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="162.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="184.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="205.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="227.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="248.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="270.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="291.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="313.0" r="6.6" fill="#D5D9DF"/>
+<circle cx="56.0" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="79.8" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="103.6" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="127.4" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="151.2" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="175.0" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="198.8" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="222.6" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="246.4" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="270.2" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="294.0" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="317.8" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="341.6" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="365.4" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="389.2" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="413.0" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="436.8" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="460.6" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="484.4" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="508.2" cy="334.5" r="6.6" fill="#D5D9DF"/>
+<circle cx="52" cy="358" r="5" fill="#0E6BA8"/>
+<text x="62" y="362" class="s">진양성 TP ≈ 11.4</text>
+<circle cx="178" cy="358" r="5" fill="#93C5E8"/>
+<text x="188" y="362" class="s">미탐 FN ≈ 0.6</text>
+<circle cx="292" cy="358" r="5" fill="#D94E28"/>
+<text x="302" y="362" class="s">위양성(오탐) FP ≈ 11.4</text>
+<circle cx="444" cy="358" r="5" fill="#C0C6CF"/>
+<text x="454" y="362" class="s">정상 TN ≈ 216.6</text>
+<rect x="562" y="66" width="328" height="312" rx="8" fill="#FFFFFF" stroke="#D8D2C5"/>
+<text x="580" y="94" class="t" font-size="13">2×2 분할표 (전체 N = 240명)</text>
+<rect x="580" y="112" width="96" height="32" fill="#ECE7DA" stroke="#CFC8B8"/>
+<text x="628.0" y="132" text-anchor="middle" class="lbl" fill="#15181C">구분</text>
+<rect x="676" y="112" width="98" height="32" fill="#ECE7DA" stroke="#CFC8B8"/>
+<text x="725.0" y="132" text-anchor="middle" class="lbl" fill="#15181C">판별기 양성(+)</text>
+<rect x="774" y="112" width="98" height="32" fill="#ECE7DA" stroke="#CFC8B8"/>
+<text x="823.0" y="132" text-anchor="middle" class="lbl" fill="#15181C">판별기 음성(-)</text>
+<rect x="580" y="144" width="96" height="44" fill="#FBF9F4" stroke="#CFC8B8"/>
+<text x="588" y="170" class="lbl" fill="#3D434D">실제 사용 (12명)</text>
+<rect x="676" y="144" width="98" height="44" fill="#E8F2F9" stroke="#CFC8B8"/>
+<text x="725.0" y="171" text-anchor="middle" class="mono" fill="#0E6BA8">TP = 11.4</text>
+<rect x="774" y="144" width="98" height="44" fill="#FFFFFF" stroke="#CFC8B8"/>
+<text x="823.0" y="171" text-anchor="middle" class="mono" fill="#525965">FN = 0.6</text>
+<rect x="580" y="188" width="96" height="44" fill="#FBF9F4" stroke="#CFC8B8"/>
+<text x="588" y="214" class="lbl" fill="#3D434D">비사용 (228명)</text>
+<rect x="676" y="188" width="98" height="44" fill="#FCEEE9" stroke="#CFC8B8"/>
+<text x="725.0" y="215" text-anchor="middle" class="mono" fill="#D94E28">FP = 11.4</text>
+<rect x="774" y="188" width="98" height="44" fill="#FFFFFF" stroke="#CFC8B8"/>
+<text x="823.0" y="215" text-anchor="middle" class="mono" fill="#525965">TN = 216.6</text>
+<text x="580" y="264" class="lbl" fill="#15181C">양성 판정자 22.8명 중 실제 사용자 비율 (PPV)</text>
+<rect x="580" y="276" width="146" height="32" rx="4" fill="#0E6BA8"/>
+<rect x="726" y="276" width="146" height="32" rx="4" fill="#D94E28"/>
+<text x="653" y="296" text-anchor="middle" class="lbl" fill="#FFF">실제 50.0% (11.4명)</text>
+<text x="799" y="296" text-anchor="middle" class="lbl" fill="#FFF">오탐 50.0% (11.4명)</text>
+<rect x="580" y="322" width="292" height="40" rx="6" fill="#F4FAF7" stroke="#157A58"/>
+<text x="590" y="346" class="lbl" fill="#157A58">P(사용 | +) = 11.4 / (11.4 + 11.4) = 0.50</text>
+<text x="30" y="402" class="s">※ 원 점 개수는 240명 정수 표현을 위해 TP=11, FN=1, FP=11, TN=217로 반올림 시각화했으며, 분할표는 기댓값(소수 첫째 자리)을 표시했습니다.</text>
+</svg>

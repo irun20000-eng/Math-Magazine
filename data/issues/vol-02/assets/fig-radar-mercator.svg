@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img" aria-label="메르카토르 도법 위도별 면적 확대율 sec 제곱 그래프">
+<defs><style>
+  .t { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14px; font-weight: 700; fill: #14171C; }
+  .s { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11.5px; fill: #4E5560; }
+  .mono { font-family: "JetBrains Mono", sans-serif; font-size: 11px; font-weight: 700; }
+</style></defs>
+<rect width="880" height="340" rx="12" fill="#F6F3EB"/>
+<text x="30" y="30" class="t">메르카토르 도법의 위도별 면적 확대율: A_map / A_true = sec²(φ)</text>
+<text x="30" y="48" class="s">수능·모평 세계지도 10장 모두 메르카토르 계열 — 고위도로 갈수록 면적이 폭증해 아프리카(그린란드의 ~14배)가 작아 보입니다</text>
+<rect x="148" y="58" width="670" height="224" rx="6" fill="#FCFBF8" stroke="#D8D2C5"/>
+<text x="138" y="88" text-anchor="end" class="s" font-weight="700">적도 (0°)</text>
+<rect x="156" y="72" width="35.9" height="24" rx="4" fill="#157A58"/>
+<text x="199.9" y="88" class="mono" fill="#157A58">1.00배</text>
+<text x="138" y="124" text-anchor="end" class="s" font-weight="700">서울 (37.5°)</text>
+<rect x="156" y="108" width="57.1" height="24" rx="4" fill="#157A58"/>
+<text x="221.1" y="124" class="mono" fill="#157A58">1.59배</text>
+<text x="138" y="160" text-anchor="end" class="s" font-weight="700">런던 (51.5°)</text>
+<rect x="156" y="144" width="92.7" height="24" rx="4" fill="#0E6BA8"/>
+<text x="256.7" y="160" class="mono" fill="#0E6BA8">2.58배</text>
+<text x="138" y="196" text-anchor="end" class="s" font-weight="700">60° (정확히 4배)</text>
+<rect x="156" y="180" width="143.7" height="24" rx="4" fill="#0E6BA8"/>
+<text x="307.7" y="196" class="mono" fill="#0E6BA8">4.00배</text>
+<text x="138" y="232" text-anchor="end" class="s" font-weight="700">그린란드 (72°)</text>
+<rect x="156" y="216" width="376.3" height="24" rx="4" fill="#D94E28"/>
+<text x="540.3" y="232" class="mono" fill="#D94E28">10.47배</text>
+<text x="138" y="268" text-anchor="end" class="s" font-weight="700">북극권 인근 (75°)</text>
+<rect x="156" y="252" width="536.5" height="24" rx="4" fill="#D94E28"/>
+<text x="700.5" y="268" class="mono" fill="#D94E28">14.93배</text>
+<text x="148" y="306" class="s">※ 위도 60°에서는 cos(60°)=1/2 이므로 면적 확대율이 정확히 sec²(60°) = 4배가 됩니다. (대안: 등면적 도법 이퀄어스)</text>
+</svg>

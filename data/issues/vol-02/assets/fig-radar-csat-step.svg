@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-label="수능 1등급 연속 정규분포 4퍼센트와 정수 표준점수 계단 점프">
+<defs><style>
+  .t { font-family: "IBM Plex Sans KR", sans-serif; font-size: 14px; font-weight: 700; fill: #14171C; }
+  .s { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11px; fill: #4E5560; }
+  .ax { font-family: "JetBrains Mono", sans-serif; font-size: 10px; fill: #4E5560; }
+  .b { font-family: "IBM Plex Sans KR", sans-serif; font-size: 11px; font-weight: 700; }
+</style></defs>
+<rect width="900" height="380" rx="12" fill="#F6F3EB"/>
+<text x="30" y="30" class="t">수능 1등급이 4%를 넘는 이유: 연속 정규곡선 vs 정수 표준점수 계단(동점자 전원 1등급)</text>
+<text x="30" y="48" class="s">국·수(S=20Z+100)는 1점당 ΔZ=0.05, 탐구(S=10Z+50)는 ΔZ=0.10으로 계급폭이 2배 넓어 동점자 초과 폭이 커집니다</text>
+<rect x="72" y="62" width="500" height="240" rx="6" fill="#FCFBF8" stroke="#D8D2C5"/>
+<rect x="253.8" y="185.8" width="22.7" height="116.2" fill="rgba(180,186,196,0.22)" stroke="#B5BCC6" stroke-width="1"/>
+<rect x="276.5" y="195.0" width="22.7" height="107.0" fill="rgba(180,186,196,0.22)" stroke="#B5BCC6" stroke-width="1"/>
+<rect x="299.3" y="203.7" width="22.7" height="98.3" fill="rgba(217,78,40,0.28)" stroke="#D94E28" stroke-width="1"/>
+<rect x="322.0" y="211.9" width="22.7" height="90.1" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="344.7" y="219.7" width="22.7" height="82.3" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="367.5" y="227.0" width="22.7" height="75.0" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="390.2" y="233.8" width="22.7" height="68.2" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="412.9" y="240.1" width="22.7" height="61.9" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="435.6" y="246.0" width="22.7" height="56.0" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="458.4" y="251.4" width="22.7" height="50.6" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="481.1" y="256.5" width="22.7" height="45.5" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<rect x="503.8" y="261.1" width="22.7" height="40.9" fill="rgba(14,107,168,0.24)" stroke="#0E6BA8" stroke-width="1"/>
+<polyline fill="none" stroke="#15181C" stroke-width="2.4" points="72.0,90.2 76.5,92.7 81.1,95.2 85.6,97.7 90.2,100.3 94.7,102.7 99.3,105.2 103.8,107.7 108.4,110.2 112.9,112.6 117.5,115.1 122.0,117.5 126.5,119.9 131.1,122.3 135.6,124.7 140.2,127.0 144.7,129.4 149.3,131.7 153.8,134.1 158.4,136.4 162.9,138.7 167.5,140.9 172.0,143.2 176.5,145.4 181.1,147.7 185.6,149.9 190.2,152.1 194.7,154.3 199.3,156.4 203.8,158.6 208.4,160.7 212.9,162.8 217.5,164.9 222.0,167.0 226.5,169.0 231.1,171.1 235.6,173.1 240.2,175.1 244.7,177.1 249.3,179.0 253.8,181.0 258.4,182.9 262.9,184.8 267.5,186.7 272.0,188.6 276.5,190.4 281.1,192.3 285.6,194.1 290.2,195.9 294.7,197.6 299.3,199.4 303.8,201.1 308.4,202.9 312.9,204.5 317.5,206.2 322.0,207.9 326.5,209.5 331.1,211.1 335.6,212.7 340.2,214.3 344.7,215.9 349.3,217.4 353.8,218.9 358.4,220.4 362.9,221.9 367.5,223.4 372.0,224.8 376.5,226.3 381.1,227.7 385.6,229.0 390.2,230.4 394.7,231.8 399.3,233.1 403.8,234.4 408.4,235.7 412.9,237.0 417.5,238.2 422.0,239.5 426.5,240.7 431.1,241.9 435.6,243.1 440.2,244.3 444.7,245.4 449.3,246.6 453.8,247.7 458.4,248.8 462.9,249.9 467.5,250.9 472.0,252.0 476.5,253.0 481.1,254.0 485.6,255.0 490.2,256.0 494.7,257.0 499.3,257.9 503.8,258.9 508.4,259.8 512.9,260.7 517.5,261.6 522.0,262.4 526.5,263.3 531.1,264.1 535.6,265.0 540.2,265.8 544.7,266.6 549.3,267.4 553.8,268.1 558.4,268.9 562.9,269.6 567.5,270.4 572.0,271.1"/>
+<line x1="322.3" y1="62" x2="322.3" y2="302" stroke="#157A58" stroke-width="2.2" stroke-dasharray="5 3"/>
+<text x="326.3" y="80" class="b" fill="#157A58">이론 4.00%선</text>
+<text x="326.3" y="96" class="ax" fill="#157A58">z = 1.751</text>
+<text x="310.6" y="290" text-anchor="middle" class="b" fill="#B63A17">동점</text>
+<text x="72.0" y="318" text-anchor="middle" class="ax">1.2</text>
+<text x="162.9" y="318" text-anchor="middle" class="ax">1.4</text>
+<text x="253.8" y="318" text-anchor="middle" class="ax">1.6</text>
+<text x="344.7" y="318" text-anchor="middle" class="ax">1.8</text>
+<text x="435.6" y="318" text-anchor="middle" class="ax">2.0</text>
+<text x="526.5" y="318" text-anchor="middle" class="ax">2.2</text>
+<text x="322.0" y="340" text-anchor="middle" class="s">표준화 점수 Z (국·수 1점 간격 ΔZ = 0.05)</text>
+<rect x="594" y="62" width="284" height="240" rx="8" fill="#FFF" stroke="#D8D2C5"/>
+<text x="610" y="90" class="t" font-size="12.5">실측 데이터 비교 (2026 vs 2027 수능)</text>
+<text x="610" y="118" class="b" fill="#0E6BA8">● 2026 수학 1등급 (128점컷)</text>
+<text x="618" y="136" class="s">21,797명 (4.62%) · 만점 780명 (139점)</text>
+<text x="610" y="166" class="b" fill="#D94E28">● 2027 수학 (응시 488,134명)</text>
+<text x="618" y="184" class="s">만점 605명 (-22.4%) · 1등급컷 127점</text>
+<text x="610" y="214" class="b" fill="#157A58">● 2027 선택과목 비율</text>
+<rect x="610" y="226" width="160.4" height="22" fill="#0E6BA8"/>
+<rect x="770.4" y="226" width="83.0" height="22" fill="#D94E28"/>
+<rect x="853.4" y="226" width="6.6" height="22" fill="#157A58"/>
+<text x="610" y="264" class="s">확통 64.15% · 미적 33.21% · 기하 2.63%</text>
+<text x="610" y="286" class="s" fill="#B63A17" font-weight="700">탐구(ΔZ=0.10) 예: 생윤 1등급 7.36%</text>
+</svg>
