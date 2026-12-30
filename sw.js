@@ -1,4 +1,4 @@
-const CACHE_NAME = "prism-magazine-v4";
+const CACHE_NAME = "prism-magazine-v5";
 const PRECACHE_URLS = [
   "./",
   "./index.html",

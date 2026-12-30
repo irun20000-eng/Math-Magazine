@@ -177,6 +177,12 @@ img {
   align-items: center;
   gap: 1.1rem;
   overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.subnav-inner::-webkit-scrollbar {
+  display: none;
 }
 
 .subnav-link {

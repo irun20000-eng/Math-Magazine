@@ -7,9 +7,13 @@ export function escapeHtml(value) {
     .replaceAll("'", "&#39;");
 }
 
+export function formatInline(value) {
+  return escapeHtml(value).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+}
+
 function renderStoryBlock(block) {
   if (block.type === "p") {
-    return `<p>${escapeHtml(block.text)}</p>`;
+    return `<p>${formatInline(block.text)}</p>`;
   }
   if (block.type === "math") {
     return `<div class="story-math">${escapeHtml(block.latex)}</div>`;
@@ -18,7 +22,7 @@ function renderStoryBlock(block) {
     return `
       <div class="callout-box">
         <strong>${escapeHtml(block.title)}</strong>
-        <div>${escapeHtml(block.text)}</div>
+        <div>${formatInline(block.text)}</div>
       </div>`;
   }
   if (block.type === "figure") {
@@ -36,7 +40,7 @@ export function renderMagazineView(container, issue, coverStory) {
     <section id="sec-cover" class="mag-section">
       <div class="cover-spread">
         <article class="cover-poster">
-          <img class="cover-bg" src="${escapeHtml(issue.cover.image)}" alt="PRISM Vol.01 표지 일러스트" />
+          <img class="cover-bg" src="${escapeHtml(issue.cover.image)}" alt="PRISM ${escapeHtml(issue.vol)} 표지 일러스트" />
           <div class="cover-top">
             <div class="cover-kicker">${escapeHtml(issue.cover.kicker)}</div>
             <h1 class="cover-masthead">${escapeHtml(issue.cover.masthead)}</h1>
@@ -115,7 +119,7 @@ export function renderMagazineView(container, issue, coverStory) {
             </figure>
 
             <div class="prose">
-              ${card.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+              ${card.paragraphs.map((p) => `<p>${formatInline(p)}</p>`).join("")}
             </div>
 
             <div class="story-math">${escapeHtml(card.keyFormula)}</div>
@@ -219,7 +223,7 @@ export function renderMagazineView(container, issue, coverStory) {
         <h3>${escapeHtml(issue.classroomLens.title)}</h3>
         <p class="radar-deck">${escapeHtml(issue.classroomLens.subtitle)}</p>
         <div class="prose">
-          ${issue.classroomLens.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+          ${issue.classroomLens.paragraphs.map((p) => `<p>${formatInline(p)}</p>`).join("")}
         </div>
       </article>
     </section>

@@ -1,4 +1,4 @@
-import { escapeHtml, renderGuideSectionHtml } from "./renderer.js";
+import { escapeHtml, formatInline, renderGuideSectionHtml } from "./renderer.js";
 
 function renderWorksheetModeHtml(worksheet, issue, includeAnswers) {
   return `
@@ -92,10 +92,10 @@ function renderMagazineEditionHtml(issue, coverStory, guide, includeGuide) {
         <h3 style="margin:2px 0 6px; font-size:12.5pt;">${escapeHtml(ch.title)}</h3>
         ${ch.blocks
           .map((b) => {
-            if (b.type === "p") return `<p style="margin:0 0 7px; font-size:9.8pt;">${escapeHtml(b.text)}</p>`;
+            if (b.type === "p") return `<p style="margin:0 0 7px; font-size:9.8pt;">${formatInline(b.text)}</p>`;
             if (b.type === "math") return `<div class="story-math">${escapeHtml(b.latex)}</div>`;
             if (b.type === "callout")
-              return `<div class="ws-reading-box"><strong>${escapeHtml(b.title)}:</strong> ${escapeHtml(b.text)}</div>`;
+              return `<div class="ws-reading-box"><strong>${escapeHtml(b.title)}:</strong> ${formatInline(b.text)}</div>`;
             if (b.type === "figure")
               return `<figure class="print-figure"><img src="${escapeHtml(b.src)}" alt="${escapeHtml(b.caption)}" /><figcaption>${escapeHtml(b.caption)}</figcaption></figure>`;
             return "";
